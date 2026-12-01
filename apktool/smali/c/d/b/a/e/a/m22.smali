@@ -1,0 +1,67 @@
+.class public final Lc/d/b/a/e/a/m22;
+.super Ljava/lang/Object;
+.source ""
+
+# interfaces
+.implements Lc/d/b/a/e/a/oo1;
+
+
+# instance fields
+.field public final synthetic a:Lc/d/b/a/e/a/pn1;
+
+
+# direct methods
+.method public constructor <init>(Lc/d/b/a/e/a/pn1;)V
+    .locals 0
+
+    iput-object p1, p0, Lc/d/b/a/e/a/m22;->a:Lc/d/b/a/e/a/pn1;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(IJLjava/lang/String;)V
+    .locals 8
+
+    iget-object v0, p0, Lc/d/b/a/e/a/m22;->a:Lc/d/b/a/e/a/pn1;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    sub-long v2, v1, p2
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move v1, p1
+
+    move-object v7, p4
+
+    .line 1
+    invoke-virtual/range {v0 .. v7}, Lc/d/b/a/e/a/pn1;->f(IJLjava/lang/Exception;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Lc/d/b/a/g/f;
+
+    return-void
+.end method
+
+.method public final b(IJ)V
+    .locals 3
+
+    iget-object v0, p0, Lc/d/b/a/e/a/m22;->a:Lc/d/b/a/e/a/pn1;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    sub-long/2addr v1, p2
+
+    invoke-virtual {v0, p1, v1, v2}, Lc/d/b/a/e/a/pn1;->b(IJ)Lc/d/b/a/g/f;
+
+    return-void
+.end method

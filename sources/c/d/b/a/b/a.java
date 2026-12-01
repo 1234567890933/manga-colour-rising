@@ -1,0 +1,43 @@
+package c.d.b.a.b;
+
+import android.content.ComponentName;
+import android.content.ServiceConnection;
+import android.os.IBinder;
+import androidx.annotation.RecentlyNonNull;
+import java.util.concurrent.BlockingQueue;
+import java.util.concurrent.LinkedBlockingQueue;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.TimeoutException;
+
+/* JADX INFO: loaded from: classes.dex */
+public class a implements ServiceConnection {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public boolean f3250a = false;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final BlockingQueue<IBinder> f3251b = new LinkedBlockingQueue();
+
+    @RecentlyNonNull
+    public IBinder a(long j, @RecentlyNonNull TimeUnit timeUnit) throws InterruptedException, TimeoutException {
+        b.v.c.g("BlockingServiceConnection.getServiceWithTimeout() called on main thread");
+        if (this.f3250a) {
+            throw new IllegalStateException("Cannot call get on this connection more than once");
+        }
+        this.f3250a = true;
+        IBinder iBinderPoll = this.f3251b.poll(j, timeUnit);
+        if (iBinderPoll != null) {
+            return iBinderPoll;
+        }
+        throw new TimeoutException("Timed out waiting for the service connection");
+    }
+
+    @Override // android.content.ServiceConnection
+    public final void onServiceConnected(@RecentlyNonNull ComponentName componentName, @RecentlyNonNull IBinder iBinder) {
+        this.f3251b.add(iBinder);
+    }
+
+    @Override // android.content.ServiceConnection
+    public final void onServiceDisconnected(@RecentlyNonNull ComponentName componentName) {
+    }
+}

@@ -1,0 +1,220 @@
+package c.d.b.a.f.b;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class r {
+    public static l3<Long> A;
+    public static l3<Boolean> A0;
+    public static l3<Long> B;
+    public static l3<Boolean> B0;
+    public static l3<Integer> C;
+    public static l3<Boolean> C0;
+    public static l3<Long> D;
+    public static l3<Boolean> D0;
+    public static l3<Integer> E;
+    public static l3<Long> E0;
+    public static l3<Integer> F;
+    public static l3<Boolean> F0;
+    public static l3<Integer> G;
+    public static l3<Boolean> G0;
+    public static l3<Integer> H;
+    public static l3<Boolean> H0;
+    public static l3<Integer> I;
+    public static l3<Boolean> I0;
+    public static l3<Long> J;
+    public static l3<Boolean> J0;
+    public static l3<Boolean> K;
+    public static l3<Integer> K0;
+    public static l3<String> L;
+    public static l3<Boolean> L0;
+    public static l3<Long> M;
+    public static l3<Boolean> M0;
+    public static l3<Integer> N;
+    public static l3<Boolean> N0;
+    public static l3<Double> O;
+    public static l3<Boolean> O0;
+    public static l3<Integer> P;
+    public static l3<Integer> Q;
+    public static l3<Boolean> R;
+    public static l3<Boolean> S;
+    public static l3<Boolean> T;
+    public static l3<Boolean> U;
+    public static l3<Boolean> V;
+    public static l3<Boolean> W;
+    public static l3<Boolean> X;
+    public static l3<Boolean> Y;
+    public static l3<Boolean> Z;
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static List<l3<?>> f9689a;
+    public static l3<Boolean> a0;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public static l3<Long> f9690b;
+    public static l3<Boolean> b0;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static l3<Long> f9691c;
+    public static l3<Boolean> c0;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static l3<Long> f9692d;
+    public static l3<Boolean> d0;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static l3<String> f9693e;
+    public static l3<Boolean> e0;
+    public static l3<String> f;
+    public static l3<Boolean> f0;
+    public static l3<Integer> g;
+    public static l3<Boolean> g0;
+    public static l3<Integer> h;
+    public static l3<Boolean> h0;
+    public static l3<Integer> i;
+    public static l3<Boolean> i0;
+    public static l3<Integer> j;
+    public static l3<Boolean> j0;
+    public static l3<Integer> k;
+    public static l3<Boolean> k0;
+    public static l3<Integer> l;
+    public static l3<Boolean> l0;
+    public static l3<Integer> m;
+    public static l3<Boolean> m0;
+    public static l3<Integer> n;
+    public static l3<Boolean> n0;
+    public static l3<Integer> o;
+    public static l3<Boolean> o0;
+    public static l3<Integer> p;
+    public static l3<Boolean> p0;
+    public static l3<String> q;
+    public static l3<Boolean> q0;
+    public static l3<Long> r;
+    public static l3<Boolean> r0;
+    public static l3<Long> s;
+    public static l3<Boolean> s0;
+    public static l3<Long> t;
+    public static l3<Boolean> t0;
+    public static l3<Long> u;
+    public static l3<Boolean> u0;
+    public static l3<Long> v;
+    public static l3<Boolean> v0;
+    public static l3<Long> w;
+    public static l3<Boolean> w0;
+    public static l3<Long> x;
+    public static l3<Boolean> x0;
+    public static l3<Long> y;
+    public static l3<Boolean> y0;
+    public static l3<Long> z;
+    public static l3<Boolean> z0;
+
+    static {
+        Boolean bool = Boolean.FALSE;
+        f9689a = Collections.synchronizedList(new ArrayList());
+        Collections.synchronizedSet(new HashSet());
+        f9690b = a("measurement.ad_id_cache_time", 10000L, 10000L, u.f9745a);
+        f9691c = a("measurement.monitoring.sample_period_millis", 86400000L, 86400000L, t.f9725a);
+        f9692d = a("measurement.config.cache_time", 86400000L, 3600000L, h0.f9442a);
+        f9693e = a("measurement.config.url_scheme", "https", "https", q0.f9667a);
+        f = a("measurement.config.url_authority", "app-measurement.com", "app-measurement.com", e1.f9367a);
+        g = a("measurement.upload.max_bundles", 100, 100, n1.f9614a);
+        h = a("measurement.upload.max_batch_size", 65536, 65536, a2.f9278a);
+        i = a("measurement.upload.max_bundle_size", 65536, 65536, k2.f9521a);
+        j = a("measurement.upload.max_events_per_bundle", 1000, 1000, x2.f9816a);
+        k = a("measurement.upload.max_events_per_day", 100000, 100000, i3.f9476a);
+        l = a("measurement.upload.max_error_events_per_day", 1000, 1000, w.f9786a);
+        m = a("measurement.upload.max_public_events_per_day", 50000, 50000, v.f9768a);
+        n = a("measurement.upload.max_conversions_per_day", 10000, 10000, y.f9838a);
+        o = a("measurement.upload.max_realtime_events_per_day", 10, 10, x.f9813a);
+        p = a("measurement.store.max_stored_events_per_app", 100000, 100000, b0.f9302a);
+        q = a("measurement.upload.url", "https://app-measurement.com/a", "https://app-measurement.com/a", a0.f9274a);
+        r = a("measurement.upload.backoff_period", 43200000L, 43200000L, d0.f9349a);
+        s = a("measurement.upload.window_interval", 3600000L, 3600000L, c0.f9324a);
+        t = a("measurement.upload.interval", 3600000L, 3600000L, f0.f9395a);
+        u = a("measurement.upload.realtime_upload_interval", 10000L, 10000L, e0.f9366a);
+        v = a("measurement.upload.debug_upload_interval", 1000L, 1000L, g0.f9420a);
+        w = a("measurement.upload.minimum_delay", 500L, 500L, j0.f9496a);
+        x = a("measurement.alarm_manager.minimum_interval", 60000L, 60000L, i0.f9473a);
+        y = a("measurement.upload.stale_data_deletion_interval", 86400000L, 86400000L, l0.f9549a);
+        z = a("measurement.upload.refresh_blacklisted_config_interval", 604800000L, 604800000L, k0.f9519a);
+        A = a("measurement.upload.initial_upload_delay_time", 15000L, 15000L, n0.f9613a);
+        B = a("measurement.upload.retry_time", 1800000L, 1800000L, m0.f9581a);
+        C = a("measurement.upload.retry_count", 6, 6, p0.f9653a);
+        D = a("measurement.upload.max_queue_time", 2419200000L, 2419200000L, o0.f9633a);
+        E = a("measurement.lifetimevalue.max_currency_tracked", 4, 4, r0.f9694a);
+        F = a("measurement.audience.filter_result_max_count", 200, 200, t0.f9726a);
+        G = a("measurement.upload.max_public_user_properties", 25, 25, null);
+        H = a("measurement.upload.max_event_name_cardinality", 500, 500, null);
+        I = a("measurement.upload.max_public_event_params", 25, 25, null);
+        J = a("measurement.service_client.idle_disconnect_millis", 5000L, 5000L, s0.f9711a);
+        K = a("measurement.test.boolean_flag", bool, bool, v0.f9769a);
+        L = a("measurement.test.string_flag", "---", "---", u0.f9746a);
+        M = a("measurement.test.long_flag", -1L, -1L, x0.f9814a);
+        N = a("measurement.test.int_flag", -2, -2, w0.f9787a);
+        Double dValueOf = Double.valueOf(-3.0d);
+        O = a("measurement.test.double_flag", dValueOf, dValueOf, z0.f9856a);
+        P = a("measurement.experiment.max_ids", 50, 50, y0.f9839a);
+        Q = a("measurement.max_bundles_per_iteration", 100, 100, c1.f9325a);
+        R = a("measurement.validation.internal_limits_internal_event_params", bool, bool, b1.f9303a);
+        Boolean bool2 = Boolean.TRUE;
+        S = a("measurement.collection.firebase_global_collection_flag_enabled", bool2, bool2, d1.f9350a);
+        T = a("measurement.collection.efficient_engagement_reporting_enabled_2", bool2, bool2, g1.f9421a);
+        U = a("measurement.collection.redundant_engagement_removal_enabled", bool, bool, f1.f9396a);
+        V = a("measurement.client.freeride_engagement_fix", bool2, bool2, i1.f9474a);
+        W = a("measurement.collection.log_event_and_bundle_v2", bool2, bool2, h1.f9443a);
+        X = a("measurement.quality.checksum", bool, bool, null);
+        Y = a("measurement.sdk.dynamite.allow_remote_dynamite3", bool2, bool2, k1.f9520a);
+        Z = a("measurement.sdk.collection.validate_param_names_alphabetical", bool2, bool2, j1.f9497a);
+        a0 = a("measurement.audience.use_bundle_end_timestamp_for_non_sequence_property_filters", bool, bool, m1.f9582a);
+        b0 = a("measurement.audience.refresh_event_count_filters_timestamp", bool, bool, l1.f9550a);
+        c0 = a("measurement.audience.use_bundle_timestamp_for_event_count_filters", bool, bool, o1.f9634a);
+        d0 = a("measurement.sdk.collection.retrieve_deeplink_from_bow_2", bool2, bool2, q1.f9668a);
+        e0 = a("measurement.sdk.collection.last_deep_link_referrer2", bool2, bool2, p1.f9654a);
+        f0 = a("measurement.sdk.collection.last_deep_link_referrer_campaign2", bool, bool, s1.f9712a);
+        g0 = a("measurement.sdk.collection.last_gclid_from_referrer2", bool, bool, r1.f9695a);
+        h0 = a("measurement.sdk.collection.enable_extend_user_property_size", bool2, bool2, u1.f9747a);
+        i0 = a("measurement.upload.file_lock_state_check", bool, bool, t1.f9727a);
+        j0 = a("measurement.ga.ga_app_id", bool, bool, w1.f9788a);
+        k0 = a("measurement.lifecycle.app_in_background_parameter", bool, bool, v1.f9770a);
+        l0 = a("measurement.integration.disable_firebase_instance_id", bool, bool, y1.f9840a);
+        m0 = a("measurement.lifecycle.app_backgrounded_engagement", bool, bool, x1.f9815a);
+        n0 = a("measurement.collection.service.update_with_analytics_fix", bool, bool, z1.f9857a);
+        o0 = a("measurement.service.use_appinfo_modified", bool, bool, d2.f9351a);
+        p0 = a("measurement.client.firebase_feature_rollout.v1.enable", bool2, bool2, c2.f9326a);
+        q0 = a("measurement.client.sessions.check_on_reset_and_enable2", bool2, bool2, f2.f9397a);
+        r0 = a("measurement.scheduler.task_thread.cleanup_on_exit", bool, bool, e2.f9368a);
+        s0 = a("measurement.upload.file_truncate_fix", bool, bool, h2.f9444a);
+        t0 = a("measurement.sdk.referrer.delayed_install_referrer_api", bool, bool, g2.f9422a);
+        u0 = a("measurement.sdk.screen.disabling_automatic_reporting", bool2, bool2, j2.f9498a);
+        v0 = a("measurement.sdk.screen.manual_screen_view_logging", bool2, bool2, i2.f9475a);
+        a("measurement.collection.synthetic_data_mitigation", bool, bool, l2.f9551a);
+        w0 = a("measurement.service.configurable_service_limits", bool2, bool2, n2.f9615a);
+        x0 = a("measurement.client.configurable_service_limits", bool2, bool2, m2.f9583a);
+        y0 = a("measurement.androidId.delete_feature", bool2, bool2, p2.f9655a);
+        z0 = a("measurement.client.global_params", bool2, bool2, o2.f9635a);
+        A0 = a("measurement.service.global_params", bool2, bool2, r2.f9696a);
+        B0 = a("measurement.service.global_params_in_payload", bool2, bool2, q2.f9669a);
+        C0 = a("measurement.client.string_reader", bool2, bool2, t2.f9728a);
+        D0 = a("measurement.sdk.attribution.cache", bool2, bool2, s2.f9713a);
+        E0 = a("measurement.sdk.attribution.cache.ttl", 604800000L, 604800000L, v2.f9771a);
+        F0 = a("measurement.service.database_return_empty_collection", bool2, bool2, u2.f9748a);
+        G0 = a("measurement.service.ssaid_removal", bool2, bool2, w2.f9789a);
+        H0 = a("measurement.client.consent_state_v1", bool2, bool2, z2.f9858a);
+        I0 = a("measurement.client.3p_consent_state_v1", bool2, bool2, y2.f9841a);
+        J0 = a("measurement.service.consent_state_v1_W36", bool, bool, b3.f9304a);
+        K0 = a("measurement.service.storage_consent_support_version", 203590, 203590, a3.f9279a);
+        L0 = a("measurement.client.ad_impression", bool2, bool2, e3.f9369a);
+        M0 = a("measurement.service.ad_impression", bool2, bool2, d3.f9352a);
+        N0 = a("measurement.service.separate_public_internal_event_blacklisting", bool2, bool2, g3.f9423a);
+        O0 = a("measurement.service.directly_maybe_log_error_events", bool, bool, f3.f9398a);
+    }
+
+    public static <V> l3<V> a(String str, V v2, V v3, j3<V> j3Var) {
+        l3<V> l3Var = new l3<>(str, v2, v3, j3Var, null);
+        f9689a.add(l3Var);
+        return l3Var;
+    }
+}

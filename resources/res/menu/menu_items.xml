@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_noun_home_2247413"
+        android:id="@+id/home"
+        android:title="@string/home"/>
+    <item
+        android:icon="@drawable/ic_round_search_24"
+        android:id="@+id/search"
+        android:title="@string/search"/>
+    <item
+        android:icon="@drawable/ic_round_star_rate_24"
+        android:id="@+id/fav"
+        android:title="@string/favorites"/>
+    <item
+        android:icon="@drawable/ic_round_brightness_low_24"
+        android:id="@+id/options"
+        android:title="@string/settings"/>
+</menu>
